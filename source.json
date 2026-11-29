@@ -27,7 +27,8 @@
           "localizedDescription": "[![Install from FlekSt0re](https://raw.githubusercontent.com/camhoc/Madeira/main/docs/assets/install-flekstore.png)](https://flekstore.com/madeira)\n\nNeed help installing or setting up JIT? Use FlekStore: https://flekstore.com/madeira\nWith FlekStore you don't need to refresh every 7 days: it lasts a year.\n\n☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.180**\nEverything since 0.2.101 (the version number now matches the build number). This is a test build and has not been tested on a device yet: please send a log with Get Help for anything that breaks.\n\n**App**\n• **Storage screen:** see what uses space, remove several games at once, and choose whether their files go too\n• **Store pages:** Install and Update work from the sheet, and it no longer reopens after you close it\n• **Remove from Library:** the confirmation now appears on the page you are on\n• **Steam:** pick the download server in Settings\n• **About:** shows the version and whether a newer build exists\n• Clearer default resolution label; overlays follow the screen's orientation\n\n**Controls**\n• Attempted fix for controllers that did nothing in Madeira but worked in other apps\n• Option to swap A/B and X/Y on any controller\n• The mouse stick can be turned off from the config\n\n**Game fixes (not yet tested on a device)**\n• **Baldur's Gate 3:** Madeira Dock starts the game without Larian's launcher\n• **Grounded:** recommended settings start the game program directly\n• **Stray and other Unre…",
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.180-og/Madeira.Nightly.180.og.ipa",
           "size": 234996705,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "_sig": "2026-11-27T00:55:20Z|234996705"
         },
         {
           "version": "0.2.101",
@@ -37,37 +38,41 @@
           "localizedDescription": "☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.101**\nEverything since 0.2.100. This is a test build and has not been tested on a device yet: please send a log with Get Help for anything that breaks.\n\n**Controls**\n• **Touch controls:** a stick zone can move the mouse, and can hold an extra action when pushed far\n• **Touch controls:** buttons can latch and press a second key\n• **Touch controls:** button opacity and colour\n• **Gyro aim:** more activation buttons and an on-screen Gyro button\n• **Touch mode:** a tap moves the pointer first, then clicks\n• **Controller:** claims controller input again if the first try at app start was too early\n\n**Game fixes**\n• **Left 4 Dead 2:** downloaded Workshop add-ons are copied where the game looks for them\n• **Madeira Dock:** games with no .exe launch option use the best non-beta Windows option\n• Fix for the Visual C++ installer failing in some Unreal games\n• **Baldur's Gate 3** launcher: room for the fourth Chromium memory pool\n\nThanks to BOR1NG (Avery Felts), MetalSharp-Wine (LGPL-2.1, FEX parts MIT) and Mesa/KosmicKrisp (MIT). Full source for this build is attached.\n\n---\n\n☕ **Support Madeira:** https://buymeacoffee.com/camhawk",
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.101-og/Madeira.Nightly.0.2.101.og.ipa",
           "size": 234182560,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "_sig": "2026-11-25T05:20:53Z|234182560"
         },
         {
           "version": "0.2.100",
           "buildVersion": "178",
           "marketingVersion": "Madeira Nightly 0.2.100",
-          "date": "2026-11-25T01:24:43Z",
+          "date": "2026-11-25T01:50:08Z",
           "localizedDescription": "☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.100**\nEverything since 0.2.95. This is a test build: please send a log with Get Help for anything that breaks.\n\n**New**\n• **New look:** more screens use Apple's standard style (start screen, store pages, the \"Did it work?\" card, Get Help, first-time setup)\n• **Controllers on iPad:** no more second (blue) highlight on menus\n• **DX12 games:** newer KosmicKrisp (Mesa 26.3.1), and compiled shaders are saved, so later launches start faster\n• **Steam:** the Launch arguments field now works when \"The game\" is picked\n• **Touch camera:** with Pointer mode set to Relative, finger camera follows your sensitivity setting\n• **Mouse lock (iPad):** keeps asking again if iPadOS says no at first\n• **Tap to click:** better timing for taps and tap-and-hold\n• **Game Dock:** finds PhysX and other installers in every Steam library, including external drives\n\n**Game fixes**\n• **Raft** reaches the main menu\n• **Left 4 Dead 2** start fix\n• **Baldur's Gate 3** launcher: memory and .NET fixes (still closes after about 11 s; more logs added)\n• **Batman: Arkham** games reach the title screen with PhysX\n• **Black Ops 3, Overwatch 2:** more logging to find their crashes\n\n**Known issues**\n• Baldur's Gate 3 and Black Ops 3 still close early\n• A few games need a short hold instead of a quick tap to click\n\nThanks to BOR1NG (Avery Felts), MetalSharp-Wine (LGPL-2.1, FEX parts MIT) and Mesa/KosmicKrisp (MIT). Full source for this…",
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.100-og/Madeira.Nightly.0.2.100.og.ipa",
           "size": 234045664,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "_sig": "2026-11-25T01:50:08Z|234045664"
         },
         {
           "version": "0.2.0",
           "buildVersion": "173",
           "marketingVersion": "Madeira Nightly 0.2.95 (original bundle ID)",
-          "date": "2026-11-23T22:28:39Z",
+          "date": "2026-11-26T02:30:42Z",
           "localizedDescription": "**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n\n**Install with FlekStore:** https://flekstore.com/madeira\n\n---\n\n**Madeira Nightly 0.2.95 (original bundle ID, build 173)**\n\nA nightly build for testers. It uses the original bundle ID `com.willfaust.madeora`. The complete source of this exact build is attached (`Madeira Nightly 0.2.95 og source.zip`): the Madeira tree as it was built, with the wine, FEX, DXMT and Dock folders and Madeira's own FEX and Dock patches already applied.\n\nThis build contains code ported from MetalSharp (AGPL-3.0), written by BOR1NG (Avery Felts, https://github.com/aaf2tbz): the Overwatch 2 fixes, section views, debug registers, XSAVE state revert and the opt-in Intel flag behaviour. It also contains code from MetalSharp-Wine (LGPL-2.1) and MetalSharp's FEX patches (MIT), and from Mullion (LGPL-2.1-or-later, https://github.com/dttdrv/mullion). Thank you. Details are in THIRD-PARTY-NOTICES.md and SOURCE-INFO.txt. Madeira's own code stays GPL-3.0-or-later.\n\nNot included in the source: private keys and tokens, and the build machine's scripts.\n\n---\n\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)",
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.95-og/Madeira.Nightly.0.2.95.og.ipa",
           "size": 231642818,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "_sig": "2026-11-26T02:30:42Z|231642818"
         },
         {
           "version": "0.2.0",
           "buildVersion": "150",
           "marketingVersion": "Madeira Nightly 0.2.72 (original bundle ID)",
-          "date": "2026-11-21T22:15:35Z",
+          "date": "2026-11-26T02:32:05Z",
           "localizedDescription": "**Madeira Nightly 0.2.72**\r\nEverything big since 0.2.32\r\n\r\n**Where we were at 0.2.32**\r\n- Built on the older Wine (11.4) and older FEX and DXMT\r\n- Batch uninstall, Move Games, Reset All / Verify All, session menu tabs, mouse lock, auto controller setup, BepInEx mods and Get Game Parts had just landed\r\n- Overwatch 2 didn't get in game\r\n- LEGO Star Wars: The Complete Saga drew a black world\r\n\r\n**Tested and working on our phones**\r\n- **Wine 11.22:** a big under-the-hood update, plus newer FEX and DXMT\r\n- **DirectX 12 games** start and show a picture again\r\n- **Resident Evil Village:** plays full screen, and the intro and prologue videos play (use Wi-Fi, see below)\r\n- **Slay the Spire 2:** black screen fixed\r\n- **Deep Rock Galactic (DX11):** runs great, over 100 FPS in places\r\n- **LEGO Star Wars: The Complete Saga:** the world draws again\r\n- **Battle.net** launcher opens again\r\n- **Steam** no longer hangs for minutes when it can't connect\r\n- **DirectX badge** shows which DirectX the game really used\r\n- **Console look:** Settings → Appearance → Console look\r\n- **Fewer crashes** in games that start lots of threads\r\n\r\n**New, not tested yet (tell us how it goes)**\r\n- **Fallout: New Vegas:** launcher window shows again\r\n- **Satisfactory:** crash at start and the Visual C++ (x64) box fixed\r\n- **Slay the Spire 2:** smoother, built-in setting\r\n- **Vintage Story:** missing graphics fixed\r\n- **Controllers:** more fixes in games\r\n- **Share Logs** now includes the game's own log files\r\n- **C…",
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.72-og/Madeira.Nightly.0.2.72.ipa",
           "size": 226957947,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "_sig": "2026-11-26T02:32:05Z|226957947"
         }
       ],
       "appPermissions": {
