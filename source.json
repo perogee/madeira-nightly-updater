@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.181",
+          "buildVersion": "181",
+          "marketingVersion": "Madeira Nightly 0.2.181",
+          "date": "2026-11-29T17:15:13Z",
+          "localizedDescription": "**Install with FlekStore:** https://flekstore.com/madeira\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n\n---\n\n**Madeira Nightly 0.2.181**\nEverything since 0.2.180. This is a test build and most of it has not been tested on a device yet: please send a log with Get Help for anything that breaks.\nSo far the iPhone build is untested on a device; on iPad it has passed launch and game checks (LEGO Star Wars passed, more in progress).\n\n**What's New**\n• **Steam online status:** Madeira no longer says you're offline while the JIT shortcut has mobile data switched off (not yet tested on cellular)\n• **Library:** Select several games and delete them at once; touch and hold a game to Uninstall\n• **Stores:** a Windows Desktop button, with Add a Free Game and Steam Workshop in the + menu; sign-in is in Settings\n• **Add a Free Game:** a new sheet\n• **Quit game:** if a game is still running 30 seconds later, Madeira closes itself (not for games started through Madeira Dock)\n• **Storage:** rows open their folder in Files; the recycle bins can be emptied\n• **Steam Big Picture:** off by default, in Settings > Appearance\n• **Steam:** import a controller layout\n• **Downloads:** optionally use Wi-Fi and cellular together (off by default, uses mobile data)\n• **Graphics packages (experimental):** import a .wcp package for one game\n• **Get Help:** tidier screens and a \"Game stuck? Get Help\" row in the in-game menu\n\n**Games (not yet tested on a device)**\n• **Brown Dust II:** fix f…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.181-og/Madeira.Nightly.181.og.ipa",
+          "size": 235710936,
+          "_sig": "2026-11-29T17:15:12Z|235710936",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.180",
           "buildVersion": "180",
           "marketingVersion": "Madeira Nightly 0.2.180",
