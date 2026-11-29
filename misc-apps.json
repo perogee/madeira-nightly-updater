@@ -3,7 +3,7 @@
     "name": "Misc. Sources",
     "identifier": "io.github.misc-emulators.source",
     "subtitle": "Emulators for iPhone",
-    "description": "Auto-updated source for MeloNX, Manic EMU, DolphiniOS and ARMSX2, built from each project's own releases.",
+    "description": "Auto-updated source for MeloNX, Manic EMU, DolphiniOS, ARMSX2 and LiveExec32, built from each project's own releases.",
     "tintColor": "#5B6CFF"
   },
   "apps": [
@@ -46,6 +46,17 @@
       "localizedDescription": "ARMSX2 is a PlayStation 2 emulator for ARM devices, based on PCSX2. These are the nightly iOS builds (unsigned). Requires JIT.",
       "tintColor": "#1FA2FF",
       "category": "games"
+    },
+    {
+      "name": "LiveExec32",
+      "upstream": "github:LiveContainer/LiveExec32",
+      "asset": "\\.ipa$",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "developerName": "LiveContainer",
+      "subtitle": "Run 32-bit iOS apps (nightly).",
+      "localizedDescription": "LiveExec32 runs old 32-bit iOS apps and games on modern devices. These are the nightly builds.",
+      "tintColor": "#3C8DFF",
+      "category": "utilities"
     }
   ]
 }
