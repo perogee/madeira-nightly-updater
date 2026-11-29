@@ -2,7 +2,7 @@
   "name": "Misc. Sources",
   "identifier": "io.github.misc-emulators.source",
   "subtitle": "Emulators for iPhone",
-  "description": "Auto-updated source for MeloNX, Manic EMU, DolphiniOS and ARMSX2, built from each project's own releases.",
+  "description": "Auto-updated source for MeloNX, Manic EMU, DolphiniOS, ARMSX2 and LiveExec32, built from each project's own releases.",
   "tintColor": "#5B6CFF",
   "iconURL": "https://perogee.github.io/madeira-nightly-updater/icons/com.aoshuang.manicemu.png",
   "apps": [
@@ -209,6 +209,33 @@
         "privacy": {}
       },
       "_upstream": "github:ARMSX2/ARMSX2"
+    },
+    {
+      "name": "LiveExec32",
+      "developerName": "LiveContainer",
+      "subtitle": "Run 32-bit iOS apps (nightly).",
+      "localizedDescription": "LiveExec32 runs old 32-bit iOS apps and games on modern devices. These are the nightly builds.",
+      "tintColor": "#3C8DFF",
+      "category": "utilities",
+      "bundleIdentifier": "com.kdt.LiveExec32",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "2",
+          "marketingVersion": "Nightly Release @ 20261120",
+          "date": "2026-11-20T14:36:06Z",
+          "localizedDescription": "**Commit:** [d38512922fee7f32e8b98327ac9f971f557b780d](https://github.com/LiveContainer/LiveExec32/commit/d38512922fee7f32e8b98327ac9f971f557b780d)\n**Message:** Document runtime compatibility fixes and game validation\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveExec32/actions/runs/44753404500/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveExec32/releases/download/nightly/com.kdt.liveexec32_0.0.1.ipa",
+          "size": 15134182,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "_upstream": "github:LiveContainer/LiveExec32"
     }
   ],
   "news": []
