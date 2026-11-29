@@ -96,16 +96,25 @@ def build_versions(upstream, asset_re, current_bundle_id, cached, cap, need_icon
             if not pattern.search(asset["name"]):
                 continue
             url = asset["browser_download_url"]
+            # Rolling releases (e.g. a single "nightly" tag) replace files under
+            # the same URL, so identify a build by URL + upload time, not URL alone.
+            uploaded = asset.get("updated_at") or asset.get("created_at") or ""
+            sig = f"{uploaded}|{asset['size']}"
+            rel_date = rel.get("published_at") or rel.get("created_at") or ""
             meta = {
                 "marketingVersion": rel.get("name") or rel["tag_name"],
-                "date": rel.get("published_at") or rel.get("created_at"),
+                "date": max(rel_date, uploaded),
                 "localizedDescription": short_notes(rel.get("body")) or rel["tag_name"],
                 "downloadURL": url,
                 "size": asset["size"],
             }
+            prev = cached.get(url)
+            # Entries from before this check have no _sig; trust them if the size matches.
+            fresh = prev is not None and (
+                prev.get("_sig") == sig or ("_sig" not in prev and prev.get("size") == asset["size"]))
             want_icon = need_icon and icon is None and not found
-            if url in cached and not want_icon:
-                entry = {**cached[url], **meta}
+            if fresh and not want_icon:
+                entry = {**prev, **meta, "_sig": sig}
                 bundle_id = current_bundle_id
             else:
                 print(f"  reading {asset['name']} ({rel['tag_name']})")
@@ -116,6 +125,7 @@ def build_versions(upstream, asset_re, current_bundle_id, cached, cap, need_icon
                     "version": info.get("CFBundleShortVersionString", "0"),
                     "buildVersion": str(info.get("CFBundleVersion", "0")),
                     **meta,
+                    "_sig": sig,  # AltStore ignores unknown keys
                 }
                 if info.get("MinimumOSVersion"):
                     entry["minOSVersion"] = info["MinimumOSVersion"]
@@ -201,7 +211,7 @@ def sync_misc():
         cached = {v["downloadURL"]: v for v in prev.get("versions", [])}
         bundle_id = prev.get("bundleIdentifier")
         icon_path = os.path.join(ICON_DIR, f"{bundle_id}.png") if bundle_id else None
-        need_icon = not (icon_path and os.path.exists(icon_path))
+        need_icon = not cfg.get("iconURL") and not (icon_path and os.path.exists(icon_path))
         try:
             bundle_id, versions, icon = build_versions(
                 up, cfg.get("asset", r"\.ipa$"), bundle_id, cached, MAX_MISC_VERSIONS, need_icon)
@@ -221,7 +231,9 @@ def sync_misc():
                 f.write(icon)
         app = {k: cfg[k] for k in APP_FIELDS if k in cfg}
         app["bundleIdentifier"] = bundle_id
-        if os.path.exists(os.path.join(ICON_DIR, icon_file)):
+        if cfg.get("iconURL"):  # override, e.g. when the icon only lives in Assets.car
+            app["iconURL"] = cfg["iconURL"]
+        elif os.path.exists(os.path.join(ICON_DIR, icon_file)):
             app["iconURL"] = PAGES_BASE + f"{ICON_DIR}/{icon_file}"
         elif prev.get("iconURL"):
             app["iconURL"] = prev["iconURL"]
