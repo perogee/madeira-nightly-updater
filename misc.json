@@ -164,6 +164,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.1-nightly.20261202.0547",
+          "buildVersion": "261",
+          "marketingVersion": "ARMSX2 nightly 20261202 (b97f4f1e49)",
+          "date": "2026-12-02T06:19:37Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- OSD: ARMSX2 3.0 on Android\n- Android: a pause asked for while a game boots is kept\n- Android: notifications wait while the game is paused\n- PS2 Mode: Delete for imported songs and videos\n- About: the licenses test counts FFmpeg's entry\n- About: FFmpeg in the third-party licenses\n- Controller Preview: the readings beside the pad on a wide screen\n- Controller Preview: a screen…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
+          "size": 41401936,
+          "_sig": "2026-12-02T06:19:37Z|41401936",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.6.1-nightly.20261129.1658",
           "buildVersion": "261",
           "marketingVersion": "ARMSX2 nightly 20261129 (c727c2d13c)",
@@ -206,17 +217,6 @@
           "size": 41101991,
           "minOSVersion": "17.4",
           "_sig": "2026-11-25T00:49:08Z|41101991"
-        },
-        {
-          "version": "2.6.0-nightly.20261123.2028",
-          "buildVersion": "260",
-          "marketingVersion": "ARMSX2 nightly 20261123 (d8d9a02783)",
-          "date": "2026-11-23T20:48:23Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- EE: charge taking an exception 9 cycles, as the console takes\n- EE: charge ERET 6 cycles, as the console takes\n- EE rec: do not charge a cycle the interpreter does not after ERET, SYSCALL and EI\n- EE: charge SYNC.P 5 cycles, as the console takes\n- microVU: keep the program cache in a few large blocks, bounded by the RAM cap\n- iOS: put EmulatorBridge on the main actor\n- iOS:…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261123/ARMSX2-nightly-20261123-d8d9a02783-iOS-arm64.ipa",
-          "size": 40949886,
-          "minOSVersion": "17.4",
-          "_sig": "2026-11-23T20:48:23Z|40949886"
         }
       ],
       "appPermissions": {
