@@ -164,6 +164,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.1-nightly.20261205.1714",
+          "buildVersion": "261",
+          "marketingVersion": "ARMSX2 nightly 20261205 (5288308cc8)",
+          "date": "2026-12-05T17:48:48Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- External launch: open a disc sent as a file:// link\n- Library: say how to reach a playlist outside the game folders\n- Disc names: show the file name of a disc opened through a games folder\n- Library: open a playlist through its games folder without All files access\n- Library: read .m3u playlists of a game's discs\n- PS2 Mode: leave out Quick menu side\n- tests: VifRows checks…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261205/ARMSX2-nightly-20261205-5288308cc8-iOS-arm64.ipa",
+          "size": 41414625,
+          "_sig": "2026-12-05T17:48:48Z|41414625",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.6.1-nightly.20261202.0547",
           "buildVersion": "261",
           "marketingVersion": "ARMSX2 nightly 20261202 (b97f4f1e49)",
@@ -206,17 +217,6 @@
           "size": 41389234,
           "minOSVersion": "17.4",
           "_sig": "2026-11-25T21:31:26Z|41389234"
-        },
-        {
-          "version": "2.6.0-nightly.20261124.1937",
-          "buildVersion": "260",
-          "marketingVersion": "ARMSX2 nightly 20261124 (61a4b2b2f6)",
-          "date": "2026-11-25T00:49:08Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- iOS: skip the indentation commit in git blame\n- Translations: the MaliSX2 driver notice in all 19 languages\n- Android: regenerate the PGO profile on the source with the VU1 chunk store and the EE two-issue timing model\n- microVU: the program memory bound is 192 MiB\n- VU1 chunk store: a lookup that installs a body writes no log line\n- VU AOT: a routine keeps up to 32 tiered b…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261124/ARMSX2-nightly-20261124-61a4b2b2f6-iOS-arm64.ipa",
-          "size": 41101991,
-          "minOSVersion": "17.4",
-          "_sig": "2026-11-25T00:49:08Z|41101991"
         }
       ],
       "appPermissions": {
