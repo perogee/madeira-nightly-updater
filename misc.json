@@ -167,11 +167,11 @@
           "version": "2.6.1-nightly.20261210.0410",
           "buildVersion": "261",
           "marketingVersion": "ARMSX2 nightly 20261210 (0a9a34bac5)",
-          "date": "2026-12-10T04:46:05Z",
+          "date": "2026-12-10T11:00:26Z",
           "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: overlays from the quick menu, set per game\n- Android: a held L2/R2 stays held while a stick moves\n- GS: the burst memo's filter is keyed by a quick key, not the signature\n- GS: one packet compare per burst memo lookup, block hashes read once\n- GS: the copy road's box holds the last row and column of a line\n- GS: the burst memo files a burst under a hash of its whole…",
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
           "size": 41576863,
-          "_sig": "2026-12-10T04:46:05Z|41576863",
+          "_sig": "2026-12-10T11:00:26Z|41576863",
           "minOSVersion": "17.4"
         },
         {
