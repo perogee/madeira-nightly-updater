@@ -164,6 +164,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.1-nightly.20261213.0028",
+          "buildVersion": "261",
+          "marketingVersion": "ARMSX2 nightly 20261213 (6dda8839a1)",
+          "date": "2026-12-13T01:03:18Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Tests: the worker's hold in the WaitForEmpty tests starts after the wait\n- iOS: stop the menu music players instead of pausing them\n- iOS: the live preview return pill sits below the Dynamic Island\n- iOS: one Settings Preset checked at a time, shown in the Settings list\n- iOS: Sorani Kurdish as an app language\n- Android: put scrambled DualSense / DualShock 4 layouts back\n- P…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
+          "size": 42473967,
+          "_sig": "2026-12-13T01:03:18Z|42473967",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.6.1-nightly.20261212.1412",
           "buildVersion": "261",
           "marketingVersion": "ARMSX2 nightly 20261212 (3587306ea1)",
@@ -205,17 +216,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261205/ARMSX2-nightly-20261205-5288308cc8-iOS-arm64.ipa",
           "size": 41414625,
           "_sig": "2026-12-05T17:48:48Z|41414625",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.6.1-nightly.20261202.0547",
-          "buildVersion": "261",
-          "marketingVersion": "ARMSX2 nightly 20261202 (b97f4f1e49)",
-          "date": "2026-12-02T06:19:37Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- OSD: ARMSX2 3.0 on Android\n- Android: a pause asked for while a game boots is kept\n- Android: notifications wait while the game is paused\n- PS2 Mode: Delete for imported songs and videos\n- About: the licenses test counts FFmpeg's entry\n- About: FFmpeg in the third-party licenses\n- Controller Preview: the readings beside the pad on a wide screen\n- Controller Preview: a screen…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
-          "size": 41401936,
-          "_sig": "2026-12-02T06:19:37Z|41401936",
           "minOSVersion": "17.4"
         }
       ],
