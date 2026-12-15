@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.209",
+          "buildVersion": "209",
+          "marketingVersion": "Madeira Nightly 0.2.209",
+          "date": "2026-12-15T04:30:23Z",
+          "localizedDescription": "**Madeira Nightly 0.2.209**\nEverything since 0.2.181. This is a test build and most of it has not been tested on a device: please send a log with Get Help for anything that breaks.\n\n**What's New**\n- **Game page:** a simpler page with Display, Controls and Fixes; the rest is under Advanced\n- **Game Jolt:** paste a game's link in Settings to add it\n- **Graphics presets:** pick a preset for a game\n- **Unity game options:** a tidier page\n\n**Games (not yet tested on a device)**\n- New recommended settings: Batman: Arkham Asylum, Deep Rock Galactic, Hollow Knight: Silksong, Mewgenics, RimWorld, Supermarket Simulator, Terraria\n\n**Engine**\n- Many crash and stability fixes in Direct3D, FEX, Wine and the iOS layer\n- Newer Metal Shader Converter (4.0.3, off by default)\n- Some new fixes are included but switched off until they have been tested\n\nFull source for this build is attached.",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.209-og/Madeira.Nightly.209.og.ipa",
+          "size": 264924022,
+          "_sig": "2026-12-15T04:30:22Z|264924022",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.181",
           "buildVersion": "181",
           "marketingVersion": "Madeira Nightly 0.2.181",
