@@ -18,6 +18,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "9",
+          "marketingVersion": "v2.1.0",
+          "date": "2026-12-16T01:25:41Z",
+          "localizedDescription": "- Added PS2 support\r\n  · RetroAchievements\r\n  · Advanced core settings\r\n  · Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  · JIT support\r\n  · Advanced core settings\r\n  · Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  · A creative, powerful core with a built-in game companion\r\n  · GB, GBC, GBA, and NDS\r\n  · Dual-screen skins for GB, GBC, and GBA\r\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\r\n- Added watchOS support\r\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\r\n  · Game Save sync\r\n  · Screenshots, Fast Forward, Save States, and volume\r\n  · Manage watchOS games anytime from Manic EMU on iOS\r\n- Added tvOS support\r\n  · Nearly the same experience as Manic EMU on iOS\r\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\r\n  · Two Library modes\r\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\r\n  · Local mode stores data on Apple TV\r\n  · Global navigation with Siri Remote and external controllers\r\n  · Top Shelf shortcuts for history and the Library\r\n  · Use the iOS Remote app trackpad as a pointer on 3DS, NDS, Wii, PokeDaisy, DOS, and Symbian\r\n  · Hold Select in a game to enter pointer mode and tap the screen\r\n  · Dual-screen layout like the 3DS/NDS, with an option to add a main/sub-screen layout, allowing flexible configuration of the position and size o…",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
+          "_sig": "2026-12-16T00:37:52Z|326348407",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.2",
           "buildVersion": "5",
           "marketingVersion": "v2.0.2",
@@ -60,17 +71,6 @@
           "size": 227390683,
           "minOSVersion": "15.0",
           "_sig": "2026-04-16T16:27:22Z|227390683"
-        },
-        {
-          "version": "1.9.1",
-          "buildVersion": "7",
-          "marketingVersion": "v1.9.1",
-          "date": "2026-04-15T15:27:33Z",
-          "localizedDescription": "Heads up: v1.9.1 will corrupt save files in J2ME (J2meJS core), and we’re really sorry about that. As a temporary workaround, we suggest backing up the save file \"XXX.j2mejs.srm\" in the \"Manic EMU - Datas\" folder. We'll look into whether we can recover the save data.\r\n\r\n### JIT (iOS 26 & Earlier)\r\n\r\n- Implemented broad JIT support compatible with iOS 26 and earlier versions\r\n- Integrated support for StikDebug’s universal.js launcher (Special thanks to @Stossy11)\r\n- Added JIT support for:\r\n    - 3DS (Citra)\r\n    - Dreamcast (Flycast)\r\n    - Nintendo DS (melonDS)\r\n    - Nintendo 64 (GLideN64 RDP / mupen64plus.next  Special thanks to  @Fareblyat)\r\n    - DOS (dosbox-pure)\r\n    - PlayStation 1 (beetle-psx)\r\n    - Added setting to enable/re-enable JIT directly from the app\r\n    - Improved JIT handling flow for iOS 26 (automatic redirect to reinitialize when required)\r\n\r\n### Core & Emulator Updates\r\n\r\n- Updated 3DS (Azahar) to latest upstream\r\n- Updated PSP (PPSSPP) to latest upstream\r\n- Added SNES core (snes9x; sideloaded availability)\r\n- Added PS1 core (PCSX-ReARMed)\r\n\r\n### 3DS Improvements\r\n\r\n- Fixed Vulkan-related crashes (Azahar)\r\n- Fixed Home Menu compilation and freezing issues\r\n- Added Artic Base Home Menu support\r\n- Added support for transferring data from real hardware via Artic Base\r\n- Added Pretendo network configuration support\r\n- Improved Home Menu integration (direct install logic)\r\n- Added fast-forward support (Citra)\r\n- Added full-screen AirPlay mirroring (Citra)…",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v1.9.1/ManicEMU.v1.9.1.SideloadJIT.ipa",
-          "size": 227362235,
-          "minOSVersion": "15.0",
-          "_sig": "2026-04-15T15:27:33Z|227362235"
         }
       ],
       "appPermissions": {
