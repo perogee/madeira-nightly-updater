@@ -20,6 +20,28 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.215",
+          "buildVersion": "215",
+          "marketingVersion": "Madeira Nightly 0.2.215",
+          "date": "2026-12-18T02:41:57Z",
+          "localizedDescription": "**Madeira Nightly 0.2.215**\n**Not yet tested on a device.** Please send a log with Get Help for anything that breaks.\n\n**What's New**\n- **Wine Linux is back:** pick it per game under Game details > Engine (download the Linux runtime first), with the Easy Anti-Cheat Linux option. Wine Linux engine by @twentyrru, using work by Zagrios\n- **Rocket League:** recommended settings are back\n- **OpenGL:** WineMetalGL is back (experimental), updated to 4.8.1, with an OpenGL picker\n- **Engine:** several older emulation and Vulkan fixes are back\n- **EA:** games bought on Steam show in the EA library; installs keep files already copied over\n- **FPS counter:** shows STALL when a game stops drawing\n- Files missing from recent builds are included again\n\nFull source for this build is attached.",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.215-og/Madeira.Nightly.215.og.ipa",
+          "size": 361615980,
+          "_sig": "2026-12-18T02:41:55Z|361615980",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.212",
+          "buildVersion": "212",
+          "marketingVersion": "Madeira Nightly 0.2.212",
+          "date": "2026-12-18T02:40:19Z",
+          "localizedDescription": "**Madeira Nightly 0.2.212**\nA test build. **Some files are missing from it:** OpenGL (WineMetalGL), the MFC runtime, ARM64 Vulkan and wineconsole. It has **no Wine Linux**. 0.2.215 brings them back.\n\n- Small additions since 0.2.209, switched off until they have been tested\n\nFull source for this build is attached.",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.212-og/Madeira.Nightly.212.og.ipa",
+          "size": 264979825,
+          "_sig": "2026-12-18T02:40:17Z|264979825",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.209",
           "buildVersion": "209",
           "marketingVersion": "Madeira Nightly 0.2.209",
