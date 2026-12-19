@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.216",
+          "buildVersion": "216",
+          "marketingVersion": "Madeira Nightly 0.2.216",
+          "date": "2026-12-18T23:40:48Z",
+          "localizedDescription": "**Madeira Nightly 0.2.216**\n**Not yet run on a device.** Please send a log with Get Help for anything that breaks.\nFull source for this build is attached. Wine Linux engine by @twentyrru, using work by Zagrios.\n\n**On by default:**\n- Game logs now upload after every run, and can be turned off in Settings > Logs > Send crash reports (`MADEIRA_LOG_OUTBOX`, `MADEIRA_LOG_EVERY_RUN`)\n- Wine Linux is the default only for the Epic Games copy of Rocket League (`MADEIRA_LINUX_DEFAULT`)\n- Black Ops III recommended settings (`MADEIRA_BO3_LIST`)\n- Fix this game offers fixes from known log patterns (`MADEIRA_AUTO_FIX_LOG_RULES`)\n\n**Off:**\n- Auto-fix by itself: nothing is applied without a tap (`MADEIRA_AUTO_FIX_SELF`)\n\n**Recommended settings lists updated:**\n- A.A.U. Black Site\n- Dawn of Defiance\n- Hollow Knight\n- Library of Ruina\n- Lunar Eclipse\n- Minecraft Dungeons\n- Project Zomboid\n- TEKKEN 8\n- White Knuckle",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
+          "size": 361751285,
+          "_sig": "2026-12-18T23:40:47Z|361751285",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.215",
           "buildVersion": "215",
           "marketingVersion": "Madeira Nightly 0.2.215",
