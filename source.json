@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.221",
+          "buildVersion": "221",
+          "marketingVersion": "Madeira Nightly 0.2.221",
+          "date": "2026-12-20T15:34:23Z",
+          "localizedDescription": "**Madeira Nightly 0.2.221**\n**Not yet run on a device.** Please send a log with Get Help for anything that breaks.\nFull source for this build is attached. Wine Linux engine by @twentyrru, using work by Zagrios.\n\n**On by default:**\n- Game pages list \"New fixes for this game\", with a switch for each, so no config lines are needed (`MADEIRA_FIX_TOGGLES`)\n\n**Off:**\n- FIFA 12: reopen the desktop for a game started by its launcher (`MADEIRA_CHILD_DESKTOP_REOPEN`)\n- FIFA 12: limit graphics memory kept for reuse (`MADEIRA_DXMT_DYN_KEEP_MB`)\n- Rocket League on Wine Linux: start without anti-cheat, offline modes only (`MADEIRA_LINUX_NOEAC`)\n- Rocket League on Wine Linux: size the memory limit to your device (`MADEIRA_LINUX_RAM_BUDGET`)\n- Touch controls: drag while a button is held (`MADEIRA_BUTTON_DRAG`)\n- Touch controls: typed button size, same size as, duplicate (`MADEIRA_BUTTON_SIZE_TOOLS`)\n- Touch controls: left and right click sides on a look zone (`MADEIRA_LOOK_CLICK_SIDES`)\n- Touch controls: swipes can step through number keys (`MADEIRA_SWIPE_COUNT`)\n- Touch controls: manage layouts outside a game (`MADEIRA_LAYOUT_MANAGER`)\n- Ask once more for executable memory when the first request is refused (`MADEIRA_POOL_RX_RETRY`)\n- BioShock (2007): collect more crash details, not a fix (`MADEIRA_FREE_ORIGIN32`)\n- Fallout: New Vegas (Epic): start the game instead of the launcher (`MADEIRA_EPIC_PROGRAM`)\n- FINAL FANTASY XIII: fix for closing when started from its launcher (`MADEIRA_WR_STRIP…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
+          "size": 362005937,
+          "_sig": "2026-12-20T15:34:22Z|362005937",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.216",
           "buildVersion": "216",
           "marketingVersion": "Madeira Nightly 0.2.216",
@@ -117,17 +128,6 @@
           "size": 231642818,
           "minOSVersion": "18.0",
           "_sig": "2026-11-26T02:30:42Z|231642818"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "150",
-          "marketingVersion": "Madeira Nightly 0.2.72 (original bundle ID)",
-          "date": "2026-11-26T02:32:05Z",
-          "localizedDescription": "**Madeira Nightly 0.2.72**\r\nEverything big since 0.2.32\r\n\r\n**Where we were at 0.2.32**\r\n- Built on the older Wine (11.4) and older FEX and DXMT\r\n- Batch uninstall, Move Games, Reset All / Verify All, session menu tabs, mouse lock, auto controller setup, BepInEx mods and Get Game Parts had just landed\r\n- Overwatch 2 didn't get in game\r\n- LEGO Star Wars: The Complete Saga drew a black world\r\n\r\n**Tested and working on our phones**\r\n- **Wine 11.22:** a big under-the-hood update, plus newer FEX and DXMT\r\n- **DirectX 12 games** start and show a picture again\r\n- **Resident Evil Village:** plays full screen, and the intro and prologue videos play (use Wi-Fi, see below)\r\n- **Slay the Spire 2:** black screen fixed\r\n- **Deep Rock Galactic (DX11):** runs great, over 100 FPS in places\r\n- **LEGO Star Wars: The Complete Saga:** the world draws again\r\n- **Battle.net** launcher opens again\r\n- **Steam** no longer hangs for minutes when it can't connect\r\n- **DirectX badge** shows which DirectX the game really used\r\n- **Console look:** Settings → Appearance → Console look\r\n- **Fewer crashes** in games that start lots of threads\r\n\r\n**New, not tested yet (tell us how it goes)**\r\n- **Fallout: New Vegas:** launcher window shows again\r\n- **Satisfactory:** crash at start and the Visual C++ (x64) box fixed\r\n- **Slay the Spire 2:** smoother, built-in setting\r\n- **Vintage Story:** missing graphics fixed\r\n- **Controllers:** more fixes in games\r\n- **Share Logs** now includes the game's own log files\r\n- **C…",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.72-og/Madeira.Nightly.0.2.72.ipa",
-          "size": 226957947,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-26T02:32:05Z|226957947"
         }
       ],
       "appPermissions": {
