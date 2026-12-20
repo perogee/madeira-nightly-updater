@@ -164,6 +164,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.7.0-nightly.20261220.1041",
+          "buildVersion": "261",
+          "marketingVersion": "ARMSX2 nightly 20261220 (30f990c113)",
+          "date": "2026-12-20T11:08:52Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Achievements: fix a crash when a game closes after its last unlock\n- ARM64: Cancel equal VU0 lanes across distinct VSUB operands\n- GameDB: Count new pictures in Budokai Tenkaichi 3 battles\n- GIF: Reclaim path 1 wrap padding once previous programs drain\n- RGB theme: stop rebuilding the whole app every frame\n- Keep the overload decision through retraining and suspend display c…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
+          "size": 43185569,
+          "_sig": "2026-12-20T11:08:52Z|43185569",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.6.1-nightly.20261214.0451",
           "buildVersion": "261",
           "marketingVersion": "ARMSX2 nightly 20261214 (2eb73a3455)",
@@ -205,17 +216,6 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
           "size": 41576863,
           "_sig": "2026-12-10T11:00:26Z|41576863",
-          "minOSVersion": "17.4"
-        },
-        {
-          "version": "2.6.1-nightly.20261208.0830",
-          "buildVersion": "261",
-          "marketingVersion": "ARMSX2 nightly 20261208 (fbecbf74de)",
-          "date": "2026-12-08T09:04:11Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- GS/HW: a draw's depth lookup no longer deletes the draw's colour target\n- GS/HW: skip the depth range check when the depth target is not found yet\n- EE interpreter: make ExitExecution a request the CPU thread takes\n- GS/Vulkan: keep frame generation off when its failure cannot be saved\n- GS/Vulkan: let the user retry frame generation, and stop forcing FIFO when it cannot run…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
-          "size": 41423407,
-          "_sig": "2026-12-08T09:04:11Z|41423407",
           "minOSVersion": "17.4"
         }
       ],
