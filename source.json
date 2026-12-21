@@ -20,6 +20,28 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.225",
+          "buildVersion": "225",
+          "marketingVersion": "Madeira Nightly 0.2.225",
+          "date": "2026-12-21T19:00:12Z",
+          "localizedDescription": "**Madeira Nightly 0.2.225**\n\n**On by default:**\n- The FPS overlay shows the real memory limit.\n- Digimon Story Time Stranger gets recommended settings.\n- Rocket League (Steam and Epic) gets recommended settings with more memory room (swap).\n\n**Off:**\n- Wine 12.0-rc2 video and web fixes (16 upstream Wine fixes), turned on in Digimon Story Time Stranger's recommended settings (`MADEIRA_WINE12_FIXES`, selection by emrah1818)",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
+          "size": 365300883,
+          "_sig": "2026-12-21T19:00:10Z|365300883",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.224",
+          "buildVersion": "224",
+          "marketingVersion": "Madeira Nightly 0.2.224",
+          "date": "2026-12-21T17:49:23Z",
+          "localizedDescription": "**Madeira Nightly 0.2.224**\n\n**On by default:**\n- Touch controls: 8-way D-pad, and Latch on controller buttons (`MADEIRA_TOUCH_DPAD8`, `MADEIRA_PAD_LATCH`)\n- Touch controls: drag while a button is held, typed button size, left and right click sides on a look zone, swipes that step through number keys, and managing layouts outside a game are now on (`MADEIRA_BUTTON_DRAG`, `MADEIRA_BUTTON_SIZE_TOOLS`, `MADEIRA_LOOK_CLICK_SIDES`, `MADEIRA_SWIPE_COUNT`, `MADEIRA_LAYOUT_MANAGER`)\n- A game's own fixes turn on by themselves for that game (`MADEIRA_GAME_FIXES_AUTO`)\n- Get Help reports include the Wine Linux game log (`MADEIRA_HELP_LINUX_LOG`)\n- Swap turns on by itself on devices with a small memory map (`MADEIRA_SWAP_SMALL_MAP`, VertXcorporation)\n- New and updated recommended settings (Reset to Recommended on the game's page): Resident Evil Requiem, State of Decay 2, Pacific Drive (`MADEIRA_BRING_BACK_LISTS`)\n\n**Off:**\n- Vulkan games: try MetalVulkan instead of MoltenVK with `vulkan = metalvulkan` in the game's config (`MADEIRA_METALVULKAN`, MetalVulkan by BOR1NG)\n- Forza Horizon 5: extra fix (`MADEIRA_SELF_VM_WRITE`)\n- Euro Truck Simulator 2 and American Truck Simulator: extra fix (`MADEIRA_TINY_WINDOW_FIX`)\n- Direct3D 12 games: extra fix (`MADEIRA_D3D12_DXBC_SLOTS`)\n- SpaceEngine: more memory details in the log, not a fix (`MADEIRA_MEM_BREAKDOWN`)\n- Yakuza Kiwami R: extra fix (`MADEIRA_EXE_WINDOW_END_PARENT_IN_WAIT`)\n- Drunken Goddess Reflux: video fixes (`MADEIRA_NV12`, `MADEIRA_W…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
+          "size": 365288724,
+          "_sig": "2026-12-21T17:49:21Z|365288724",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.221",
           "buildVersion": "221",
           "marketingVersion": "Madeira Nightly 0.2.221",
@@ -106,28 +128,6 @@
           "size": 234182560,
           "minOSVersion": "18.0",
           "_sig": "2026-11-25T05:20:53Z|234182560"
-        },
-        {
-          "version": "0.2.100",
-          "buildVersion": "178",
-          "marketingVersion": "Madeira Nightly 0.2.100",
-          "date": "2026-11-25T01:50:08Z",
-          "localizedDescription": "☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.100**\nEverything since 0.2.95.\n\n**New**\n• **New look:** more screens use Apple's standard style (start screen, store pages, the \"Did it work?\" card, Get Help, first-time setup)\n• **Controllers on iPad:** no more second (blue) highlight on menus\n• **DX12 games:** newer KosmicKrisp (Mesa 26.3.1), and compiled shaders are saved, so later launches start faster\n• **Steam:** the Launch arguments field now works when \"The game\" is picked\n• **Touch camera:** with Pointer mode set to Relative, finger camera follows your sensitivity setting\n• **Mouse lock (iPad):** keeps asking again if iPadOS says no at first\n• **Tap to click:** better timing for taps and tap-and-hold\n• **Game Dock:** finds PhysX and other installers in every Steam library, including external drives\n\n**Game fixes**\n• **Raft** reaches the main menu\n• **Left 4 Dead 2** start fix\n• **Baldur's Gate 3** launcher: memory and .NET fixes (still closes after about 11 s; more logs added)\n• **Batman: Arkham** games reach the title screen with PhysX\n• **Black Ops 3, Overwatch 2:** more logging to find their crashes\n\n**Known issues**\n• Baldur's Gate 3 and Black Ops 3 still close early\n• A few games need a short hold instead of a quick tap to click\n\n---\n\n☕ **Support Madeira:** https://buymeacoffee.com/camhawk",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.100-og/Madeira.Nightly.0.2.100.og.ipa",
-          "size": 234045664,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-25T01:50:08Z|234045664"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "173",
-          "marketingVersion": "Madeira Nightly 0.2.95 (original bundle ID)",
-          "date": "2026-11-26T02:30:42Z",
-          "localizedDescription": "**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n\n**Install with FlekStore:** https://flekstore.com/madeira\n\n---\n\n**Madeira Nightly 0.2.95 (original bundle ID, build 173)**\n\nA nightly build for testers. It uses the original bundle ID `com.willfaust.madeora`. The complete source of this exact build is attached (`Madeira Nightly 0.2.95 og source.zip`): the Madeira tree as it was built, with the wine, FEX, DXMT and Dock folders and Madeira's own FEX and Dock patches already applied.\n\nThis build contains code ported from MetalSharp (AGPL-3.0), written by BOR1NG (Avery Felts, https://github.com/aaf2tbz): the Overwatch 2 fixes, section views, debug registers, XSAVE state revert and the opt-in Intel flag behaviour. It also contains code from MetalSharp-Wine (LGPL-2.1) and MetalSharp's FEX patches (MIT), and from Mullion (LGPL-2.1-or-later, https://github.com/dttdrv/mullion). Thank you. Details are in THIRD-PARTY-NOTICES.md and SOURCE-INFO.txt. Madeira's own code stays GPL-3.0-or-later.\n\nNot included in the source: private keys and tokens, and the build machine's scripts.\n\n---\n\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.95-og/Madeira.Nightly.0.2.95.og.ipa",
-          "size": 231642818,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-26T02:30:42Z|231642818"
         }
       ],
       "appPermissions": {
