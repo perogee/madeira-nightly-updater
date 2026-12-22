@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.232",
+          "buildVersion": "232",
+          "marketingVersion": "Madeira Nightly 0.2.232",
+          "date": "2026-12-22T21:13:35Z",
+          "localizedDescription": "**Madeira Nightly 0.2.232**\n\n**On by default:**\n- Open drives plugged in after Madeira started, so Play works without a restart (`MADEIRA_EXTERNAL_LATE_DRIVES`)\n- Ask to reopen Madeira when a game's fixed address is taken (`MADEIRA_FIXED_BASE_CHECK`)\n- Get Help: a \"tell us in your own words\" box under \"Not what you saw?\" (`MADEIRA_GET_HELP_WORDS`)\n- Metal API menu: MetalVulkan and MetalCL as choices in a game's settings, cores by BOR1NG (`MADEIRA_METAL_API_MENU`)\n- Say when Low Power Mode or Eco mode slows a game (`MADEIRA_POWER_NOTICE`)\n- Upload saves and close counts as a normal end, not a crash (`MADEIRA_QUIT_UPLOAD_END`)\n- Roblox Studio: \"Log In via Browser\" opens a sign-in sheet and hands the answer back (`MADEIRA_SIGNIN_LINK`)\n- Game lists updated: Deep Rock Galactic, Teardown and Roblox Studio\n\n**On by itself for one game only:**\n- Roblox Studio: starts in the Wine desktop with its own memory list (`MADEIRA_ROBLOX_DESKTOP`)\n- Resident Evil Requiem: translated code is kept between runs, with a file size limit (`FEX_DISKCACHE`, `FEX_DISKCACHEMAXFILESIZE`)\n- OMORI: the 32-bit helper programs get their own ntdll (`MADEIRA_CHILD_NTDLL_OWN`)\n- Teardown: draw commands that also change buffers are expanded (`MADEIRA_D3D12_INDIRECT_EXPAND`)\n- Age of Empires III: Definitive Edition: executable memory is placed next to the game's exe (`MADEIRA_EXE_WINDOW_NEAR_ALLOC`)\n- Plutonium: console output no longer overwrites code in the 32-bit emulator (`MADEIRA_FEX_IOSB_WOW`)\n- Cyberpunk…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "_sig": "2026-12-22T21:13:34Z|397394889",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.231",
           "buildVersion": "231",
           "marketingVersion": "Madeira Nightly 0.2.231",
@@ -116,17 +127,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.215-og/Madeira.Nightly.215.og.ipa",
           "size": 361615980,
           "_sig": "2026-12-18T02:41:55Z|361615980",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.212",
-          "buildVersion": "212",
-          "marketingVersion": "Madeira Nightly 0.2.212",
-          "date": "2026-12-18T02:40:19Z",
-          "localizedDescription": "**Madeira Nightly 0.2.212**\nA test build. **Some files are missing from it:** OpenGL (WineMetalGL), the MFC runtime, ARM64 Vulkan and wineconsole. It has **no Wine Linux**. 0.2.215 brings them back.\n\n- Small additions since 0.2.209, switched off until they have been tested",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.212-og/Madeira.Nightly.212.og.ipa",
-          "size": 264979825,
-          "_sig": "2026-12-18T02:40:17Z|264979825",
           "minOSVersion": "18.0"
         }
       ],
