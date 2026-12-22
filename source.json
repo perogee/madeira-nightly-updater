@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.231",
+          "buildVersion": "231",
+          "marketingVersion": "Madeira Nightly 0.2.231",
+          "date": "2026-12-22T16:27:33Z",
+          "localizedDescription": "**Madeira Nightly 0.2.231**\n\n**On by default:**\n- Battle.net's installer now starts with Battle.net's own tested settings, and Battle.net's own log reaches ours (`MADEIRA_BATTLE_NET_SETUP_LIST`)\n- Epic: DLC you own is installed with the game (`MADEIRA_EPIC_DLC`)\n- Per-game fix lines are written into Madeira's log, so a shared log shows which fixes ran (`MADEIRA_FIX_LINES_TO_LOG`)\n- Sending a game's log to Get Help after the game ends no longer stops Madeira while the run is cut out of the log (`MADEIRA_GETHELP_RUN_STREAM`)\n- Ubisoft games: Ubisoft Connect's installer is not run again for each new Ubisoft game, and its install folder is written to the registry when missing (`MADEIRA_INSTALL_SKIP_LAUNCHER`, `MADEIRA_INSTALL_LAUNCHER_REGISTRY`)\n- Play on a game whose drive did not open says so, instead of \"Choose an executable\" (`MADEIRA_PLAY_DRIVE_MESSAGE`)\n- One press of Play on a Steam game is counted once in the log (`MADEIRA_PLAY_ONCE`)\n- Resident Evil Requiem and its demo: newer recommended settings lists (`MADEIRA_RE9_LISTS`)\n- Steam Cloud checks no longer fail, hold Play or stop an upload (`MADEIRA_STEAM_CLOUD_DEDUPE`, `MADEIRA_STEAM_CLOUD_RESUME`, `MADEIRA_STEAM_JOB_REPLIES`)\n- Session summary: GPU load, power modes and one line per long frame (`MADEIRA_SUMMARY_SPEED`)\n\n**On by itself for one game only:**\n- Final Fantasy XIII, Resident Evil 6, SpaceEngine, Hearts of Iron IV and SpeedRunners: constant crackle, the game is asked for sound sooner (`MADEIRA_AUDIO_RETRY_MS`)…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+          "size": 366628643,
+          "_sig": "2026-12-22T16:27:32Z|366628643",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.230",
           "buildVersion": "230",
           "marketingVersion": "Madeira Nightly 0.2.230",
@@ -116,17 +127,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.212-og/Madeira.Nightly.212.og.ipa",
           "size": 264979825,
           "_sig": "2026-12-18T02:40:17Z|264979825",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.209",
-          "buildVersion": "209",
-          "marketingVersion": "Madeira Nightly 0.2.209",
-          "date": "2026-12-15T04:30:23Z",
-          "localizedDescription": "**Madeira Nightly 0.2.209**\nEverything since 0.2.181.\n\n**What's New**\n- **Game page:** a simpler page with Display, Controls and Fixes; the rest is under Advanced\n- **Game Jolt:** paste a game's link in Settings to add it\n- **Graphics presets:** pick a preset for a game\n- **Unity game options:** a tidier page\n\n**Games (not yet tested on a device)**\n- New recommended settings: Batman: Arkham Asylum, Deep Rock Galactic, Hollow Knight: Silksong, Mewgenics, RimWorld, Supermarket Simulator, Terraria\n\n**Engine**\n- Many crash and stability fixes in Direct3D, FEX, Wine and the iOS layer\n- Newer Metal Shader Converter (4.0.3, off by default)\n- Some new fixes are included but switched off until they have been tested",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.209-og/Madeira.Nightly.209.og.ipa",
-          "size": 264924022,
-          "_sig": "2026-12-15T04:30:22Z|264924022",
           "minOSVersion": "18.0"
         }
       ],
