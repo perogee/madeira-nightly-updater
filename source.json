@@ -20,6 +20,39 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.230",
+          "buildVersion": "230",
+          "marketingVersion": "Madeira Nightly 0.2.230",
+          "date": "2026-12-22T10:31:06Z",
+          "localizedDescription": "**Madeira Nightly 0.2.230**\n\n**On by default:**\n- Windows desktop: drag shortcut icons; they snap to a grid and keep their places (`MADEIRA_DESKTOP_MOVABLE_ICONS`)\n- The in-game 60 / 40 / 30 FPS limit now also holds games that draw with Vulkan (`MADEIRA_VK_FPS_CAP`)\n- Touch controls: key and mouse buttons get \"Rapid fire (hold repeats)\" with a presses-a-second slider, asked for by Sambecat (`MADEIRA_TOUCH_RAPID`)\n- Windows crash codes get a \"What it means / Probably\" line in the alert and in madeira-summary.txt (`MADEIRA_CRASH_WORDS`)\n- Performance overlay: SWAP now shows the swap storage really used and SWAP A/S shows the address space it backs, suggested by spidy123222 (`MADEIRA_SWAP_DISK_OVERLAY`)\n- Steam downloads: a DLC whose files sit in its own product info, like Cyberpunk 2077: Phantom Liberty, is listed and downloaded, reported by bouza (`MADEIRA_STEAM_DLC_OWN_DEPOTS`)\n\n**On by itself for one game only:**\n- S.T.A.L.K.E.R. Shadow of Chernobyl, Clear Sky and Call of Pripyat: the shader compiler accepts the word point and six more words as names, register(ps, c0) style reservations, and a ps_1_x texld retry as ps_2_0 (`MADEIRA_HLSL_POINT_NAME`, `MADEIRA_HLSL_KEYWORD_NAMES`, `MADEIRA_HLSL_REGISTER_TARGET`, `MADEIRA_HLSL_SM1_TEXLD`)\n- Garry's Mod: a token query with no SID no longer crashes wow64 (`MADEIRA_WOW64_TOKEN_NULL_SID`)\n- Far Cry 3 and Trackmania: overlapped I/O polls let system completions run (`MADEIRA_OVERLAPPED_SYSTEM_APC`)\n\n**Off:**\n- MessageBoxTimeout close…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "size": 366405722,
+          "_sig": "2026-12-22T10:31:05Z|366405722",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.227",
+          "buildVersion": "227",
+          "marketingVersion": "Madeira 0.2.227 Xbox test build 4 (for Adventures)",
+          "date": "2026-12-22T09:00:42Z",
+          "localizedDescription": "xbox test build for adventures, not a normal update.\nadds xbox gdk sign-in, saves and networking parts. credit: adventures (blue7366) and xodus.\nif you installed xbox build 1 or 2, reinstall your xbox games with this one.",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
+          "size": 370252987,
+          "_sig": "2026-12-22T09:00:40Z|370252987",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.229",
+          "buildVersion": "229",
+          "marketingVersion": "Madeira Nightly 0.2.229",
+          "date": "2026-12-22T05:53:36Z",
+          "localizedDescription": "**Madeira Nightly 0.2.229**\n\n**On by default:**\n- Settings > Madeira Dock > Steam client: pick the January 2026 (still the default), September 2026 or November 2026 Steam client, then tap Switch (`MADEIRA_DOCK_CLIENT_CHOICE`)\n- 39 more games get recommended settings, only the games that had no list before (Reset to Recommended on the game's page) (`MADEIRA_PORTED_LISTS`, lists by bouza)\n- A game set to Wine Linux starts on Wine iOS by itself, with the reason shown, when the device has the small memory map or the game's anti-cheat is off (`MADEIRA_LINUX_AUTO_WINDOWS`)\n- Game lists updated: NieR:Automata, GTA V Enhanced, TEKKEN 8, Forza Horizon 5, SpaceEngine and Pacific Drive\n\n**Off:**\n- 32-bit Direct3D 8 games: run on DXMT's Direct3D 9 with `env.MADEIRA_D3D8 = d3d9` in the game's config (`MADEIRA_D3D8`, by bouza)\n- 32-bit DirectDraw games: run on cnc-ddraw with `env.MADEIRA_DDRAW = cnc` in the game's config (`MADEIRA_DDRAW`, by bouza)\n- Resident Evil 4 (2005): upload only the vertices a draw reads, with `env.DXMT_D9_VB_RANGE = 1` in the game's config (`DXMT_D9_VB_RANGE`, by bouza)\n- Fallout New Vegas: sound crash fix, with `env.MADEIRA_DSOUND_FREE_QUARANTINE = 1` in the game's config (`MADEIRA_DSOUND_FREE_QUARANTINE`)",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
+          "size": 366330653,
+          "_sig": "2026-12-22T05:53:35Z|366330653",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.225",
           "buildVersion": "225",
           "marketingVersion": "Madeira Nightly 0.2.225",
@@ -95,39 +128,6 @@
           "size": 264924022,
           "_sig": "2026-12-15T04:30:22Z|264924022",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.181",
-          "buildVersion": "181",
-          "marketingVersion": "Madeira Nightly 0.2.181",
-          "date": "2026-11-29T17:15:13Z",
-          "localizedDescription": "**Install with FlekStore:** https://flekstore.com/madeira\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n\n---\n\n**Madeira Nightly 0.2.181**\nEverything since 0.2.180.\nSo far the iPhone build is untested on a device; on iPad it has passed launch and game checks (LEGO Star Wars passed, more in progress).\n\n**What's New**\n• **Steam online status:** Madeira no longer says you're offline while the JIT shortcut has mobile data switched off (not yet tested on cellular)\n• **Library:** Select several games and delete them at once; touch and hold a game to Uninstall\n• **Stores:** a Windows Desktop button, with Add a Free Game and Steam Workshop in the + menu; sign-in is in Settings\n• **Add a Free Game:** a new sheet\n• **Quit game:** if a game is still running 30 seconds later, Madeira closes itself (not for games started through Madeira Dock)\n• **Storage:** rows open their folder in Files; the recycle bins can be emptied\n• **Steam Big Picture:** off by default, in Settings > Appearance\n• **Steam:** import a controller layout\n• **Downloads:** optionally use Wi-Fi and cellular together (off by default, uses mobile data)\n• **Graphics packages (experimental):** import a .wcp package for one game\n• **Get Help:** tidier screens and a \"Game stuck? Get Help\" row in the in-game menu\n\n**Games (not yet tested on a device)**\n• **Brown Dust II:** fix for the installer's \"Path not found\" error and for the white screen\n• Other 32-bit Delphi programs and Unity games get those two fix…",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.181-og/Madeira.Nightly.181.og.ipa",
-          "size": 235710936,
-          "_sig": "2026-11-29T17:15:12Z|235710936",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.180",
-          "buildVersion": "180",
-          "marketingVersion": "Madeira Nightly 0.2.180",
-          "date": "2026-11-27T00:55:21Z",
-          "localizedDescription": "[![Install from FlekSt0re](https://raw.githubusercontent.com/camhoc/Madeira/main/docs/assets/install-flekstore.png)](https://flekstore.com/madeira)\n\nNeed help installing or setting up JIT? Use FlekStore: https://flekstore.com/madeira\nWith FlekStore you don't need to refresh every 7 days: it lasts a year.\n\n☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.180**\nEverything since 0.2.101 (the version number now matches the build number).\n\n**App**\n• **Storage screen:** see what uses space, remove several games at once, and choose whether their files go too\n• **Store pages:** Install and Update work from the sheet, and it no longer reopens after you close it\n• **Remove from Library:** the confirmation now appears on the page you are on\n• **Steam:** pick the download server in Settings\n• **About:** shows the version and whether a newer build exists\n• Clearer default resolution label; overlays follow the screen's orientation\n\n**Controls**\n• Attempted fix for controllers that did nothing in Madeira but worked in other apps\n• Option to swap A/B and X/Y on any controller\n• The mouse stick can be turned off from the config\n\n**Game fixes (not yet tested on a device)**\n• **Baldur's Gate 3:** Madeira Dock starts the game without Larian's launcher\n• **Grounded:** recommended settings start the game program directly\n• **Stray and other Unreal games:** fix for the \"Microsoft Visual C++ Runtime\" box\n• **Resident Evil Requiem:** new memory settings (turn off wi…",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.180-og/Madeira.Nightly.180.og.ipa",
-          "size": 234996705,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-27T00:55:20Z|234996705"
-        },
-        {
-          "version": "0.2.101",
-          "buildVersion": "179",
-          "marketingVersion": "Madeira Nightly 0.2.101",
-          "date": "2026-11-25T05:20:54Z",
-          "localizedDescription": "☕ **Support Madeira:** https://buymeacoffee.com/camhawk\n\n---\n\n**Madeira Nightly 0.2.101**\nEverything since 0.2.100.\n\n**Controls**\n• **Touch controls:** a stick zone can move the mouse, and can hold an extra action when pushed far\n• **Touch controls:** buttons can latch and press a second key\n• **Touch controls:** button opacity and colour\n• **Gyro aim:** more activation buttons and an on-screen Gyro button\n• **Touch mode:** a tap moves the pointer first, then clicks\n• **Controller:** claims controller input again if the first try at app start was too early\n\n**Game fixes**\n• **Left 4 Dead 2:** downloaded Workshop add-ons are copied where the game looks for them\n• **Madeira Dock:** games with no .exe launch option use the best non-beta Windows option\n• Fix for the Visual C++ installer failing in some Unreal games\n• **Baldur's Gate 3** launcher: room for the fourth Chromium memory pool\n\n---\n\n☕ **Support Madeira:** https://buymeacoffee.com/camhawk",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.101-og/Madeira.Nightly.0.2.101.og.ipa",
-          "size": 234182560,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-25T05:20:53Z|234182560"
         }
       ],
       "appPermissions": {
