@@ -22,12 +22,12 @@
         {
           "version": "0.2.233",
           "buildVersion": "233",
-          "marketingVersion": "Madeira 0.2.233 Xbox nightly 1",
-          "date": "2026-12-23T05:08:14Z",
-          "localizedDescription": "nightly: 0.2.233 plus xbox support. xbox sign-in, library, installs and cloud saves thanks to adventures (blue7366) and xodus. not run on a device yet, test build.\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-1/Madeira.Nightly.0.2.233.Xbox.1.ipa",
-          "size": 402454496,
-          "_sig": "2026-12-23T05:08:13Z|402454496",
+          "marketingVersion": "Madeira 0.2.233 Xbox nightly 2",
+          "date": "2026-12-23T13:26:37Z",
+          "localizedDescription": "nightly: 0.2.233 plus xbox support, now with the full game pass pc list and your owned games (fix by adventures (blue7366)). xbox sign-in, library, installs and cloud saves thanks to adventures and xodus. not run on a device yet, test build.\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-2/Madeira.Nightly.0.2.233.Xbox.2.ipa",
+          "size": 402463011,
+          "_sig": "2026-12-23T13:26:36Z|402463011",
           "minOSVersion": "18.0"
         },
         {
@@ -105,17 +105,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
           "size": 365288724,
           "_sig": "2026-12-21T17:49:21Z|365288724",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.221",
-          "buildVersion": "221",
-          "marketingVersion": "Madeira Nightly 0.2.221",
-          "date": "2026-12-20T15:34:23Z",
-          "localizedDescription": "**Madeira Nightly 0.2.221**\n\n**On by default:**\n- Game pages list \"New fixes for this game\", with a switch for each, so no config lines are needed (`MADEIRA_FIX_TOGGLES`)\n\n**Off:**\n- FIFA 12: reopen the desktop for a game started by its launcher (`MADEIRA_CHILD_DESKTOP_REOPEN`)\n- FIFA 12: limit graphics memory kept for reuse (`MADEIRA_DXMT_DYN_KEEP_MB`)\n- Rocket League on Wine Linux: start without anti-cheat, offline modes only (`MADEIRA_LINUX_NOEAC`)\n- Rocket League on Wine Linux: size the memory limit to your device (`MADEIRA_LINUX_RAM_BUDGET`)\n- Touch controls: drag while a button is held (`MADEIRA_BUTTON_DRAG`)\n- Touch controls: typed button size, same size as, duplicate (`MADEIRA_BUTTON_SIZE_TOOLS`)\n- Touch controls: left and right click sides on a look zone (`MADEIRA_LOOK_CLICK_SIDES`)\n- Touch controls: swipes can step through number keys (`MADEIRA_SWIPE_COUNT`)\n- Touch controls: manage layouts outside a game (`MADEIRA_LAYOUT_MANAGER`)\n- Ask once more for executable memory when the first request is refused (`MADEIRA_POOL_RX_RETRY`)\n- BioShock (2007): collect more crash details, not a fix (`MADEIRA_FREE_ORIGIN32`)\n- Fallout: New Vegas (Epic): start the game instead of the launcher (`MADEIRA_EPIC_PROGRAM`)\n- FINAL FANTASY XIII: fix for closing when started from its launcher (`MADEIRA_WR_STRIP_NOEXEC`)\n- Some 32-bit games, such as FIFA 12, F1 2013 and Mirror's Edge: let a Windows service start (`MADEIRA_SCM_WOW64_NATIVE`)\n\nDead Space has a switch on its game page too (`d3d…",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.221-og/Madeira.Nightly.221.og.ipa",
-          "size": 362005937,
-          "_sig": "2026-12-20T15:34:22Z|362005937",
           "minOSVersion": "18.0"
         }
       ],
