@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.234",
+          "buildVersion": "234",
+          "marketingVersion": "Madeira Nightly 0.2.234",
+          "date": "2026-12-23T15:26:07Z",
+          "localizedDescription": "**Madeira Nightly 0.2.234**\n\n**On by default:**\n- Settings > Link Discord, hidden until the server side is live (`MADEIRA_DISCORD_LINK`)\n\n**New, on for everyone:**\n- The Xbox library, with Game Pass subscriptions and the Game Pass catalog, by Adventures (`MADEIRA_XBOX`)\n- Logitech mouse: Mouse 4 and 5 report the real press and release; iPadOS asks for Bluetooth once (`MADEIRA_LOGI_SIDE_BUTTONS`)\n\n**On by itself for one game only:**\n- Spin relief for the timer, now also for A.A.U. Black Site (`MADEIRA_QPC_SPIN_RELIEF`)\n- Need for Speed World: batch indexed draws (`MADEIRA_NFSW_BATCH`)\n- D3D12: 16-bit B4G4R4A4 textures, for Steam game 2058180 (`MADEIRA_D3D12_BGRA4`)\n\n**Off:**\n- Direct3D 11: let only one thread draw at a time (`MADEIRA_D3D11_SERIALIZE`)\n- D3D12: clear only the part of a texture the game names (`MADEIRA_D3D12_UAV_CLEAR_RANGES`)\n- Skip draws whose GPU pipeline failed to build (`MADEIRA_DXMT_NIL_PSO_SKIP`)\n- Direct3D 11: don't send unchanged state again (`MADEIRA_DXMT_STATE_SKIP`)\n- FEX: leave a thread alone while it is translating code (`MADEIRA_FEX_COMPILE_GUARD`)\n- FEX: take a free lock without leaving translated code (`MADEIRA_FEX_FAST_LOCKS`)\n- Black Ops III: check the last file reads when it ends (`MADEIRA_READ_RECORD`)\n- Direct3D 11: report a swap chain that has no back buffer (`MADEIRA_SWAP_INIT_FAIL`)\n- OpenGL: read the Zink driver name before its test context is made (`MADEIRA_ZINK_NAME_EARLY`)\n\nCoffees help pay for Get Help and Claude, the tools behind e…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
+          "size": 402645229,
+          "_sig": "2026-12-23T15:26:06Z|402645229",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.233",
           "buildVersion": "233",
           "marketingVersion": "Madeira 0.2.233 Xbox nightly 2",
@@ -94,17 +105,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
           "size": 365300883,
           "_sig": "2026-12-21T19:00:10Z|365300883",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.224",
-          "buildVersion": "224",
-          "marketingVersion": "Madeira Nightly 0.2.224",
-          "date": "2026-12-21T17:49:23Z",
-          "localizedDescription": "**Madeira Nightly 0.2.224**\n\n**On by default:**\n- Touch controls: 8-way D-pad, and Latch on controller buttons (`MADEIRA_TOUCH_DPAD8`, `MADEIRA_PAD_LATCH`)\n- Touch controls: drag while a button is held, typed button size, left and right click sides on a look zone, swipes that step through number keys, and managing layouts outside a game are now on (`MADEIRA_BUTTON_DRAG`, `MADEIRA_BUTTON_SIZE_TOOLS`, `MADEIRA_LOOK_CLICK_SIDES`, `MADEIRA_SWIPE_COUNT`, `MADEIRA_LAYOUT_MANAGER`)\n- A game's own fixes turn on by themselves for that game (`MADEIRA_GAME_FIXES_AUTO`)\n- Get Help reports include the Wine Linux game log (`MADEIRA_HELP_LINUX_LOG`)\n- Swap turns on by itself on devices with a small memory map (`MADEIRA_SWAP_SMALL_MAP`, VertXcorporation)\n- New and updated recommended settings (Reset to Recommended on the game's page): Resident Evil Requiem, State of Decay 2, Pacific Drive (`MADEIRA_BRING_BACK_LISTS`)\n\n**Off:**\n- Vulkan games: try MetalVulkan instead of MoltenVK with `vulkan = metalvulkan` in the game's config (`MADEIRA_METALVULKAN`, MetalVulkan by BOR1NG)\n- Forza Horizon 5: extra fix (`MADEIRA_SELF_VM_WRITE`)\n- Euro Truck Simulator 2 and American Truck Simulator: extra fix (`MADEIRA_TINY_WINDOW_FIX`)\n- Direct3D 12 games: extra fix (`MADEIRA_D3D12_DXBC_SLOTS`)\n- SpaceEngine: more memory details in the log, not a fix (`MADEIRA_MEM_BREAKDOWN`)\n- Yakuza Kiwami R: extra fix (`MADEIRA_EXE_WINDOW_END_PARENT_IN_WAIT`)\n- Drunken Goddess Reflux: video fixes (`MADEIRA_NV12`, `MADEIRA_W…",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
-          "size": 365288724,
-          "_sig": "2026-12-21T17:49:21Z|365288724",
           "minOSVersion": "18.0"
         }
       ],
