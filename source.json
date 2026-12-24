@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.235",
+          "buildVersion": "235",
+          "marketingVersion": "Madeira Nightly 0.2.235",
+          "date": "2026-12-23T22:05:27Z",
+          "localizedDescription": "**Madeira Nightly 0.2.235**\n\n**Fixed:**\n- Xbox: the app no longer closes when Xbox refuses a sign-in token. It shows what Xbox said and logs the reason instead\n\n**New, on for everyone:**\n- Engine choice on every game: Automatic, Wine iOS or Wine Linux (`MADEIRA_ENGINE_CHOICE`)\n- Wine Linux engine 0.2.183, which uses the Linux Wine of the downloaded runtime (`MADEIRA_LINUX_RUNTIME_WINE`)\n- Touch controls: a long press delay for buttons (`MADEIRA_TOUCH_LONG_PRESS`)\n- Workshop: the old version stays until the update is complete (`MADEIRA_WORKSHOP_KEEP_OLD`)\n- itch.io and Game Jolt updates keep saves and mods (`MADEIRA_STORE_UPDATE_KEEP`)\n- Back up saves also takes folders named Steam, Logs or Cache inside a game's own folder (`MADEIRA_SAVE_BACKUP_DEEP`)\n- Uninstalling a Steam game keeps a folder another game uses (`MADEIRA_STEAM_SHARED_FOLDER`)\n- No Move to for Epic, GOG, itch.io, EA, Xbox and Game Jolt games (`MADEIRA_MOVE_STORE_GUARD`)\n- Mods: the originals are written down before they move (`MADEIRA_MODS_PLAN_FIRST`)\n- A game's touch buttons stay that game's (`MADEIRA_SHARED_LAYOUT_KEEP`)\n- Epic cloud saves: asks when the saves on this device are gone (`MADEIRA_EPIC_SAVES_GONE`)\n- Settings read at the start of a launch follow the game's config lines (`MADEIRA_EARLY_CONFIG_LINES`)\n- Turning off Send crash reports also deletes waiting logs (`MADEIRA_LOG_OUTBOX_SWITCH_OFF`)\n- Xbox: picks the game's own program, not a helper (`MADEIRA_XBOX_PROGRAM_PICK`)\n- Config lines may end in…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.235-og/Madeira.Nightly.235.og.ipa",
+          "size": 405524873,
+          "_sig": "2026-12-23T22:05:26Z|405524873",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.234",
           "buildVersion": "234",
           "marketingVersion": "Madeira Nightly 0.2.234",
@@ -94,17 +105,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
           "size": 366330653,
           "_sig": "2026-12-22T05:53:35Z|366330653",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.225",
-          "buildVersion": "225",
-          "marketingVersion": "Madeira Nightly 0.2.225",
-          "date": "2026-12-21T19:00:12Z",
-          "localizedDescription": "**Madeira Nightly 0.2.225**\n\n**On by default:**\n- The FPS overlay shows the real memory limit.\n- Digimon Story Time Stranger gets recommended settings.\n- Rocket League (Steam and Epic) gets recommended settings with more memory room (swap).\n\n**Off:**\n- Wine 12.0-rc2 video and web fixes (16 upstream Wine fixes), turned on in Digimon Story Time Stranger's recommended settings (`MADEIRA_WINE12_FIXES`, selection by emrah1818)",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
-          "size": 365300883,
-          "_sig": "2026-12-21T19:00:10Z|365300883",
           "minOSVersion": "18.0"
         }
       ],
