@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.2.236",
+          "buildVersion": "236",
+          "marketingVersion": "Madeira Nightly 0.2.236",
+          "date": "2026-12-24T03:20:19Z",
+          "localizedDescription": "**Madeira Nightly 0.2.236**\n\n**New, on for everyone:**\n- MIDI music: games that play MIDI now get a built-in synthesizer instead of silence (`MADEIRA_MIDI`)\n- Screen effects: Crisp, Vivid, Cinema, Old TV, Black and white, plus sliders (`MADEIRA_SCREEN_FX`)\n- Smooth motion (iOS 26): extra frames between a game's frames (`MADEIRA_VIDEO_FRAMES`)\n- Amazon store: sign in, install and play what you own there (`MADEIRA_AMAZON`)\n- GOG cloud saves: fetch and upload, asks when both sides changed, keeps a backup before replacing (`MADEIRA_GOG_CLOUD`)\n- New compatibility page in Settings: how each title ran when tested, and on which build (`MADEIRA_COMPAT_PAGE`)\n- Aspect ratio mods on the Mods page (`MADEIRA_ASPECT_MODS`)\n- Button macros for touch and controllers (`MADEIRA_PAD_MACROS`)\n- Radial menu for touch controls: one button opens a ring of up to eight keys (`MADEIRA_RADIAL_MENU`)\n- Screenshot button in the session menu, saved to Files and Photos (`MADEIRA_SCREENSHOT`, `MADEIRA_SCREENSHOT_PHOTOS`)\n- Magnifier in the session menu: 1.5x, 2x or 3x for small text (`MADEIRA_MAGNIFIER`)\n- Xbox cloud saves repaired (`MADEIRA_XBOX_CLOUD_SAVES`)\n- Wine Linux: Helldivers 2 and Back 4 Blood start from Steam (`MADEIRA_LINUX_STEAM`)\n\n**App fixes, on for everyone:**\n- Moving a game keeps its settings (`MADEIRA_MOVE_KEEP_SETTINGS`)\n- The game page shows the game's current state (`MADEIRA_GAME_PAGE_CURRENT`)\n- Starting and stopping games is cleaner (`MADEIRA_START_STOP_CLEAN`)\n- Touch pad presses l…",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.236-og/Madeira.Nightly.236.og.ipa",
+          "size": 413406178,
+          "_sig": "2026-12-24T03:20:18Z|413406178",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.235",
           "buildVersion": "235",
           "marketingVersion": "Madeira Nightly 0.2.235",
@@ -94,17 +105,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
           "size": 370252987,
           "_sig": "2026-12-22T09:00:40Z|370252987",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.229",
-          "buildVersion": "229",
-          "marketingVersion": "Madeira Nightly 0.2.229",
-          "date": "2026-12-22T05:53:36Z",
-          "localizedDescription": "**Madeira Nightly 0.2.229**\n\n**On by default:**\n- Settings > Madeira Dock > Steam client: pick the January 2026 (still the default), September 2026 or November 2026 Steam client, then tap Switch (`MADEIRA_DOCK_CLIENT_CHOICE`)\n- 39 more games get recommended settings, only the games that had no list before (Reset to Recommended on the game's page) (`MADEIRA_PORTED_LISTS`, lists by bouza)\n- A game set to Wine Linux starts on Wine iOS by itself, with the reason shown, when the device has the small memory map or the game's anti-cheat is off (`MADEIRA_LINUX_AUTO_WINDOWS`)\n- Game lists updated: NieR:Automata, GTA V Enhanced, TEKKEN 8, Forza Horizon 5, SpaceEngine and Pacific Drive\n\n**Off:**\n- 32-bit Direct3D 8 games: run on DXMT's Direct3D 9 with `env.MADEIRA_D3D8 = d3d9` in the game's config (`MADEIRA_D3D8`, by bouza)\n- 32-bit DirectDraw games: run on cnc-ddraw with `env.MADEIRA_DDRAW = cnc` in the game's config (`MADEIRA_DDRAW`, by bouza)\n- Resident Evil 4 (2005): upload only the vertices a draw reads, with `env.DXMT_D9_VB_RANGE = 1` in the game's config (`DXMT_D9_VB_RANGE`, by bouza)\n- Fallout New Vegas: sound crash fix, with `env.MADEIRA_DSOUND_FREE_QUARANTINE = 1` in the game's config (`MADEIRA_DSOUND_FREE_QUARANTINE`)",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "_sig": "2026-12-22T05:53:35Z|366330653",
           "minOSVersion": "18.0"
         }
       ],
