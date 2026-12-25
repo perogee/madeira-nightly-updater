@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.6",
+          "buildVersion": "306",
+          "marketingVersion": "Madeira 0.3.6",
+          "date": "2026-12-24T23:35:44Z",
+          "localizedDescription": "**New since 0.3.4** (there is no public 0.3.5: everything made for it is in here)\n- Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off\n- On January 1 the app's spinners are small fireworks\n- Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux)\n- With touch controls, the iPhone vibrates where a controller would\n- Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first\n- When nothing can control the game, one line says where the touch controls are\n- \"Fix this game automatically\" reads a game's log many times faster\n- Counter-Strike 2: \"Steam's online service\" on the game's Fixes page, off until you turn it on. Read the warning there first: nobody has tried it on a device yet, and a VAC ban is permanent\n- Batch files find the small Windows tools they call, windows that opened off the screen come back, and a folder or drive can be added on copies signed with another App ID\n- Xbox: a calmer download screen, asks for the right sign-in token in games that use PlayFab, and the game's own program is started instead of a helper\n- Copies of a game from another store get that game's settings too\n- Repairs for video, memory, DirectX 9, 11 and 12, and games that quit at start\n- New or updated settings and fixes for Counter-Strike 2, Resident E…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "_sig": "2026-12-24T22:34:29Z|426678915",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.4",
           "buildVersion": "304",
           "marketingVersion": "Madeira 0.3.4",
@@ -117,17 +128,6 @@
           "size": 142473173,
           "minOSVersion": "17.0",
           "_sig": "2026-10-02T08:54:31Z|142473173"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "marketingVersion": "Madeira 0.1.0",
-          "date": "2026-10-01T09:22:54Z",
-          "localizedDescription": "Madeira runs Windows PC games on iPhone in a single app: FEX-Emu translates x86-64 to ARM64, a Wine 11 fork runs as ARM64EC, DXMT maps Direct3D 11 to Metal, and Direct3D 12 runs natively.\n\n### Install\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device. Settings should show both JIT and Memory+ green before you play.\n- Games need JIT: enable it with StikDebug (the app's **Enable JIT** button). Settings shows JIT and Memory+ status and says **Ready to play** when both are on.\n- Requires iOS 17 or later; the interface is designed for iOS 26.\n\n### In this build\n- Liquid metal in place of Liquid Glass on the navigation bar's buttons, the tab bar and the Desktop button, with a metal rim on the tab bar's lens and the search field (`MADEIRA_GLASS_SKIN=0` / `MADEIRA_LIQUID_METAL=0` in `madeira.cfg` turn them off).\n- Library: ambient light around game artwork, a card press animation, icon-only tab bar.\n- fastsync is the default sync engine.\n- New app icon.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see `legal/THIRD-PARTY-NOTICES.md`). Building from source: `tools/fetch-vcruntime.md`.\n\nLicenses and third-party notices are in the app bundle (`legal/`, `licenses/`) and in this repository.",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
-          "size": 142433883,
-          "minOSVersion": "17.0",
-          "_sig": "2026-10-01T09:22:54Z|142433883"
         }
       ],
       "appPermissions": {
