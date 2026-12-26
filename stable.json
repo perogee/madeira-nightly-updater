@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.13",
+          "buildVersion": "313",
+          "marketingVersion": "Madeira 0.3.13",
+          "date": "2026-12-26T06:40:43Z",
+          "localizedDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Pointer mode on Relative, the game's own cursor is drawn while you move it with a finger, and a tap clicks there\n- A game keeps running when the launcher that started it closes by itself\n- When Steam refuses to start a game, Madeira says why in words instead of a number\n- \"Fix this game automatically\" can use settings that already worked for the same game on the same model of iPhone or iPad\n- The Christmas and New Year look is gone. The small firework spinner stays\n- The \"Does it run?\" list has results up to December 25\n\n**Speed and memory**\n- DirectX 9, 10 and 11 games have less to do for every drawn object. This can use up to 48 MB more memory. To turn it off for a game, put `env.MADEIRA_DXMT_DYN_FAST = 0` in its settings\n- Calls from 64-bit games into Windows' own files are found faster\n- Counter-Strike 2, Deadlock and Heavy Rain's demo keep drawing while new shaders are made, so they shou…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+          "size": 435385145,
+          "_sig": "2026-12-26T05:52:18Z|435385145",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.6",
           "buildVersion": "306",
           "marketingVersion": "Madeira 0.3.6",
@@ -117,17 +128,6 @@
           "size": 142471753,
           "minOSVersion": "17.0",
           "_sig": "2026-10-03T05:43:03Z|142471753"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "2",
-          "marketingVersion": "Madeira 0.1.1",
-          "date": "2026-10-02T08:54:33Z",
-          "localizedDescription": "### Fixed\n- **Games start on iOS 26 again for free-Apple-ID installs.** Those installs get a smaller (63 GB) address map, on which Madeira's JIT memory setup failed, so every launch ended with \"The session could not start\". (#109)\n- Enabling JIT from StikDebug's own app list no longer crashes Madeira when a game starts. Madeira now explains how to enable JIT from its own Enable JIT button instead. (#109)\n- When a session can't start, Madeira now says why. (#109)\n- Games with a shared data section that isn't aligned to the iPhone's 16 KB memory pages now load. (#110)\n- Small 64-bit games built without relocation data now start. (#111)\n- The user profile's `AppData\\LocalLow` folder now exists. Games and Steam components that keep files there work, and some no longer crash at start. (#112)\n- A Steam launch that fails because the game couldn't be loaded now says so, instead of a generic \"code 45\". (#113)\n\n### Changed\n- Liquid metal is now a toggle in **Settings › Appearance**, off by default, with the system's Liquid Glass as the default look. It fades in and out.\n- Dark-mode metal highlights are a little dimmer. The ambient light around library cards is tighter and gentler on very bright artwork.\n- Diagnostic logs now begin with the device, system and signing set-up (`[device]` lines), with no names or identifiers.\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sid…",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
-          "size": 142473173,
-          "minOSVersion": "17.0",
-          "_sig": "2026-10-02T08:54:31Z|142473173"
         }
       ],
       "appPermissions": {
