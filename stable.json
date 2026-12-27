@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.19",
+          "buildVersion": "319",
+          "marketingVersion": "Madeira 0.3.19",
+          "date": "2026-12-26T22:30:52Z",
+          "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need LocalDevVPN. Settings > JIT has a test button. LocalDevVPN works as before\n- Add a Game can import a game from a folder or a zip. You can pause it and go on later\n- A new app icon in frosted glass\n- The overlay shows FPS, GPU and GPU MS in Vulkan games, and Pause works in them\n- The new Library is in German, Spanish, Korean, Brazilian Portuguese, Russian and Simplified Chinese, scrolls smoother and follows your controller\n- The Delete window names the folder that will be deleted\n- Game ratings now follow all runs of a game instead of the last one. 115 ratings were corrected\n- On iPhones with 12 GB of memory and iOS 27, a notice says when this copy of Madeira gets less memory than it could\n- Shake your device on the Credits page\n\n**Downloads**\n- Steam and EA downloads should unpack faster\n- A Steam download goes on when Steam refuses a small shared part, as with BioShock and Mafia\n- A Steam ga…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "size": 437829083,
+          "_sig": "2026-12-26T21:53:08Z|437829083",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.13",
           "buildVersion": "313",
           "marketingVersion": "Madeira 0.3.13",
@@ -117,17 +128,6 @@
           "size": 145554426,
           "minOSVersion": "17.0",
           "_sig": "2026-10-03T16:49:33Z|145554426"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "marketingVersion": "Madeira 0.1.2",
-          "date": "2026-10-03T05:43:06Z",
-          "localizedDescription": "### Fixed\n- **Direct3D 9 and Direct3D 11 games run on iOS 26 again.** The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's **Enable JIT** button (StikDebug). Settings shows JIT and Memory+ with green checks and says **Ready to play**.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see `legal/THIRD-PARTY-NOTICES.md`). Building from source: `tools/fetch-vcruntime.md`.\n\nThanks to Nick ([@125hz](https://github.com/125hz)) for tracking this down.",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
-          "size": 142471753,
-          "minOSVersion": "17.0",
-          "_sig": "2026-10-03T05:43:03Z|142471753"
         }
       ],
       "appPermissions": {
