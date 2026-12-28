@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.30",
+          "buildVersion": "330",
+          "marketingVersion": "Madeira 0.3.30",
+          "date": "2026-12-28T04:27:03Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run again uses settings that worked for other players on the same game and phone, and keeps that list up to date.\n- **Store covers:** Battle.net and the other stores' apps get a cover instead of a black card, and the Stores list shows the real logos, including Amazon Games.\n- **Mods page:** the install sheet stays open, so one pick is enough.\n- **Credits:** the support link now goes to Ko-fi.\n- **Lords of the Fallen:** Game details > Steam has a new choice, \"Play offline without Easy Anti-Cheat\". It starts the game itself, offline only, and stays off unless you turn it on.\n\n## Fixes\n- Built-in JIT: the JIT helper inside Madeira was an old copy since 0.3.0. This build carries the one built from the current code, which also finds the right port when the usual one doesn't answer.\n- Controllers on iPad: lists show one selection again, so pressing A opens only the item you picked. The highlight an…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
+          "_sig": "2026-12-28T04:26:20Z|447767867",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.23",
           "buildVersion": "323",
           "marketingVersion": "Madeira 0.3.23",
@@ -117,17 +128,6 @@
           "size": 397516646,
           "_sig": "2026-12-24T05:23:18Z|397516646",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "5",
-          "marketingVersion": "Madeira 0.2.0",
-          "date": "2026-11-04T03:29:04Z",
-          "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads with the game, with a switch per DLC\n  - beta branches, with beta codes\n  - a Workshop page per game\n  - achievements\n  - choosing the game's language\n  - downloading from a PC on the same network\n  - faster repairs\n  - a switch that turns Steam Cloud off\n- **A redesigned library.** Game details pages, a starting screen, and Settings split into pages. You can also turn on a zoomable grid in Settings › Appearance › New library grid.\n- **Recommended settings** for many games, with Reset to Recommended. Share Setup sends a game's setup to someone else.\n- **Get Help from Claude** on a game's page shares a fixes guide together with your log and config.\n- **Translations:** German, Spanish, Korean, Br…",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-          "size": 186400561,
-          "minOSVersion": "18.0",
-          "_sig": "2026-11-04T03:29:03Z|186400561"
         }
       ],
       "appPermissions": {
