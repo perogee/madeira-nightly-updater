@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.31",
+          "buildVersion": "331",
+          "marketingVersion": "Madeira 0.3.31",
+          "date": "2026-12-29T06:30:48Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- **Buckshot Roulette, Melvor Idle 2 and other Godot 4 games:** Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- **Spelunky:** with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\n## Better logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\n## Still open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\n## Before you inst…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "_sig": "2026-12-29T06:30:35Z|447796869",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.30",
           "buildVersion": "330",
           "marketingVersion": "Madeira 0.3.30",
@@ -116,17 +127,6 @@
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
           "size": 402593416,
           "_sig": "2026-12-24T06:29:41Z|402593416",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.0",
-          "buildVersion": "233",
-          "marketingVersion": "Madeira 0.3.0",
-          "date": "2026-12-24T05:23:51Z",
-          "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n- If you already have nightly 234, 235 or 236, stay on it: they are newer. They come out here as 0.3.1, 0.3.2 and 0.3.3.\n- New versions come out here from now on.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind ever…",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
-          "size": 397516646,
-          "_sig": "2026-12-24T05:23:18Z|397516646",
           "minOSVersion": "18.0"
         }
       ],
