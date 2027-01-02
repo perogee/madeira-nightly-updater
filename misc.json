@@ -164,14 +164,14 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.7.0-nightly.20261220.1041",
-          "buildVersion": "261",
-          "marketingVersion": "ARMSX2 nightly 20261220 (30f990c113)",
-          "date": "2026-12-20T11:08:52Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Achievements: fix a crash when a game closes after its last unlock\n- ARM64: Cancel equal VU0 lanes across distinct VSUB operands\n- GameDB: Count new pictures in Budokai Tenkaichi 3 battles\n- GIF: Reclaim path 1 wrap padding once previous programs drain\n- RGB theme: stop rebuilding the whole app every frame\n- Keep the overload decision through retraining and suspend display c…",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-          "size": 43185569,
-          "_sig": "2026-12-20T11:08:52Z|43185569",
+          "version": "2.7.0-nightly.20270102.1549",
+          "buildVersion": "270",
+          "marketingVersion": "ARMSX2 nightly 20270102 (dc863945c2)",
+          "date": "2027-01-02T16:21:45Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- iOS skins: fill the bar around the camera in portrait\n- GamePanels: Add contributor copyright headers to the .hack panel\n- GamePanels: Follow the player when zooming a .hack town map\n- Android: Move the .hack party automatically while live gauges are visible\n- GamePanels: Skip the .hack party draws without changing script visibility\n- Android: Clear the panel scene before lo…",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20270102/ARMSX2-nightly-20270102-dc863945c2-iOS-arm64.ipa",
+          "size": 53977178,
+          "_sig": "2027-01-02T16:21:45Z|53977178",
           "minOSVersion": "17.4"
         }
       ],
