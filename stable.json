@@ -20,6 +20,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3.35",
+          "buildVersion": "335",
+          "marketingVersion": "Madeira 0.3.35",
+          "date": "2027-01-02T10:05:27Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.35 fixes Hi-Fi RUSH, Tomb Raider, Resident Evil movies and more, and can repair Steam games by itself. -->\n## Madeira 0.3.35\n\nEverything new since 0.3.31.\n\n**Games this should fix**\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam: error code 55\n- Assetto Corsa: a stop while loading textures\n- Satisfactory on A16 and older chips: a graphics crash\n- REANIMAL: stopping after a few seconds\n- Stronghold Crusader and other old network games: the \"unable to map static data\" error\n- Star Trek: Bridge Commander: missing 16-bit and 8-bit screen modes\n- Minecraft Launcher (Xbox): new settings for its start crash\n- Overwatch: new settings from an outside contribution; it may take more than one try\n\n**More fixes**\n- Black or missing parts in some Direct3D 12 games, such as FINAL FANTASY VII REMAKE INTERGRADE, Ghost of Tsushima and Five Nights at Freddy's: Security Breach\n- More Unity games start on devices with less address spac…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
+          "_sig": "2027-01-02T10:00:52Z|438118744",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.31",
           "buildVersion": "331",
           "marketingVersion": "Madeira 0.3.31",
@@ -116,17 +127,6 @@
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
           "size": 405523884,
           "_sig": "2026-12-24T08:28:56Z|405523884",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.1",
-          "buildVersion": "234",
-          "marketingVersion": "Madeira 0.3.1",
-          "date": "2026-12-24T08:25:26Z",
-          "localizedDescription": "**New since 0.3.0**\n- Xbox library, with Game Pass subscriptions and the Game Pass catalog, by Adventures\n- Logitech mice: Mouse 4 and 5 can be held (iPadOS asks for Bluetooth once)\n- Fixes for A.A.U. Black Site and Need for Speed World\n\n**Known problem:** the app can close right after an Xbox sign-in. 0.3.2 fixes that.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.234 from camhoc/Madeira, under its new name. If you already have that nightly or a newer one, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
-          "size": 402593416,
-          "_sig": "2026-12-24T06:29:41Z|402593416",
           "minOSVersion": "18.0"
         }
       ],
